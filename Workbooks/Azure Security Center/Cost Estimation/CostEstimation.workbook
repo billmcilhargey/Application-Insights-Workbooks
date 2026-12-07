@@ -5761,69 +5761,11 @@
                               },
                               {
                                 "columnMatch": "Malware scanning enabled",
-                                "formatter": 18,
-                                "formatOptions": {
-                                  "thresholdsOptions": "colors",
-                                  "thresholdsGrid": [
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "not applicable",
-                                      "representation": "Blank",
-                                      "text": ""
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "true",
-                                      "representation": "green",
-                                      "text": "Enabled"
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "false",
-                                      "representation": "gray",
-                                      "text": "Disabled"
-                                    },
-                                    {
-                                      "operator": "Default",
-                                      "thresholdValue": null,
-                                      "representation": "orange",
-                                      "text": "Unknown"
-                                    }
-                                  ]
-                                }
+                                "formatter": 5
                               },
                               {
                                 "columnMatch": "Scanning configuration status",
-                                "formatter": 18,
-                                "formatOptions": {
-                                  "thresholdsOptions": "colors",
-                                  "thresholdsGrid": [
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Not applicable",
-                                      "representation": "Blank",
-                                      "text": ""
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Enabled - cap applied",
-                                      "representation": "green",
-                                      "text": "Enabled - cap applied"
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Disabled",
-                                      "representation": "gray",
-                                      "text": "Disabled"
-                                    },
-                                    {
-                                      "operator": "Default",
-                                      "thresholdValue": null,
-                                      "representation": "orange",
-                                      "text": "Unknown"
-                                    }
-                                  ]
-                                }
+                                "formatter": 5
                               }
                             ],
                             "rowLimit": 10000,
@@ -5899,16 +5841,8 @@
                                 "label": "Est. scan cost/mo"
                               },
                               {
-                                "columnId": "Malware scanning enabled",
-                                "label": "On-upload malware scanning enabled"
-                              },
-                              {
                                 "columnId": "Configured scanning cap GB/month",
                                 "label": "Configured cap (GB/month per account)"
-                              },
-                              {
-                                "columnId": "Scanning configuration status",
-                                "label": "Scanning configuration status"
                               },
                               {
                                 "columnId": "Estimated billable scanning GB",
@@ -10537,69 +10471,11 @@
                               },
                               {
                                 "columnMatch": "Malware scanning enabled",
-                                "formatter": 18,
-                                "formatOptions": {
-                                  "thresholdsOptions": "colors",
-                                  "thresholdsGrid": [
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "not applicable",
-                                      "representation": "Blank",
-                                      "text": ""
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "true",
-                                      "representation": "green",
-                                      "text": "Enabled"
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "false",
-                                      "representation": "gray",
-                                      "text": "Disabled"
-                                    },
-                                    {
-                                      "operator": "Default",
-                                      "thresholdValue": null,
-                                      "representation": "orange",
-                                      "text": "Unknown"
-                                    }
-                                  ]
-                                }
+                                "formatter": 5
                               },
                               {
                                 "columnMatch": "Scanning configuration status",
-                                "formatter": 18,
-                                "formatOptions": {
-                                  "thresholdsOptions": "colors",
-                                  "thresholdsGrid": [
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Not applicable",
-                                      "representation": "Blank",
-                                      "text": ""
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Enabled - cap applied",
-                                      "representation": "green",
-                                      "text": "Enabled - cap applied"
-                                    },
-                                    {
-                                      "operator": "==",
-                                      "thresholdValue": "Disabled",
-                                      "representation": "gray",
-                                      "text": "Disabled"
-                                    },
-                                    {
-                                      "operator": "Default",
-                                      "thresholdValue": null,
-                                      "representation": "orange",
-                                      "text": "Unknown"
-                                    }
-                                  ]
-                                }
+                                "formatter": 5
                               }
                             ],
                             "rowLimit": 10000,
@@ -10675,16 +10551,8 @@
                                 "label": "Est. scan cost/mo"
                               },
                               {
-                                "columnId": "Malware scanning enabled",
-                                "label": "On-upload malware scanning enabled"
-                              },
-                              {
                                 "columnId": "Configured scanning cap GB/month",
                                 "label": "Configured cap (GB/month per account)"
-                              },
-                              {
-                                "columnId": "Scanning configuration status",
-                                "label": "Scanning configuration status"
                               },
                               {
                                 "columnId": "Estimated billable scanning GB",

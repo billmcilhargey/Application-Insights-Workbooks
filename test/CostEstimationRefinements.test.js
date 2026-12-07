@@ -616,14 +616,14 @@ describe('Cost estimation workbook refinements', () => {
             assert.strictEqual(unknownScanState.resultVal, '');
             const scanningFormat = comparison.content.gridSettings.formatters.find(formatter =>
                 formatter.columnMatch === 'Malware scanning enabled');
-            assert.deepInclude(scanningFormat.formatOptions.thresholdsGrid.find(rule =>
-                rule.thresholdValue === 'not applicable'),
-            { representation: 'Blank', text: '' });
+            assert.strictEqual(scanningFormat.formatter, 5);
             const configurationFormat = comparison.content.gridSettings.formatters.find(formatter =>
                 formatter.columnMatch === 'Scanning configuration status');
-            assert.deepInclude(configurationFormat.formatOptions.thresholdsGrid.find(rule =>
-                rule.thresholdValue === 'Not applicable'),
-            { representation: 'Blank', text: '' });
+            assert.strictEqual(configurationFormat.formatter, 5);
+            assert.notInclude(comparison.content.gridSettings.labelSettings.map(label => label.columnId),
+                'Malware scanning enabled');
+            assert.notInclude(comparison.content.gridSettings.labelSettings.map(label => label.columnId),
+                'Scanning configuration status');
             assert.include(formula('EstimatedMonthlyTransactions'), '30');
             const overage = columns.find(column => column.mergedName === 'OverageTransactions').newItemData;
             assert.strictEqual(overage.find(entry => entry.criteriaContext.operator === '>=').criteriaContext.rightVal, '73000000');
